@@ -37,7 +37,7 @@ NJT_USERNAME=replace-me NJT_PASSWORD=replace-me npx -y njt-mcp stdio
 
 `NJT_MCP_BINARY` points at a local binary and skips the download. `HTTPS_PROXY` (or `https_proxy`, then `HTTP_PROXY`) is used when set. `NO_PROXY` skips the proxy for matching hosts.
 
-The same launcher is also `@sohampatwardhan/njt-mcp` on GitHub Packages. npmjs.org `njt-mcp` is the usual install.
+The same launcher is also `@tracksidetransport/njt-mcp` on GitHub Packages. npmjs.org `njt-mcp` is the usual install.
 
 From crates.io, once the crate exists:
 

@@ -135,13 +135,13 @@ cargo install njt-mcp --locked
 
 Release archives and installers are on the [GitHub Releases](https://github.com/TracksideTransport/njt-mcp/releases) page. `NJT_MCP_BINARY=/path/to/njt-mcp` uses that binary instead of the downloaded one.
 
-The same launcher is published as `@sohampatwardhan/njt-mcp` on GitHub Packages. `npx -y njt-mcp` on npmjs.org is the usual install. To use the scoped package, add this to `.npmrc` (the token needs `read:packages`):
+The same launcher is published as `@tracksidetransport/njt-mcp` on GitHub Packages. `npx -y njt-mcp` on npmjs.org is the usual install. To use the scoped package, add this to `.npmrc` (the token needs `read:packages`):
 
 ```text
-@sohampatwardhan:registry=https://npm.pkg.github.com
+@tracksidetransport:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=YOUR_GITHUB_TOKEN
 ```
 
 ```bash
-npx -y @sohampatwardhan/njt-mcp --version
+npx -y @tracksidetransport/njt-mcp --version
 ```
