@@ -3,7 +3,7 @@
 # $env:PREFIX defaults to $env:LOCALAPPDATA\njt-mcp (the exe is placed in that directory).
 $ErrorActionPreference = "Stop"
 
-$repo = "sohampatwardhan/njt-mcp"
+$repo = "TracksideTransport/njt-mcp"
 $version = $env:NJT_MCP_VERSION
 if ([string]::IsNullOrWhiteSpace($version)) {
     $base = "https://github.com/$repo/releases/latest/download"

@@ -9,7 +9,7 @@ const path = require("path");
 const zlib = require("zlib");
 const { URL } = require("url");
 
-const REPO = "sohampatwardhan/njt-mcp";
+const REPO = "TracksideTransport/njt-mcp";
 
 const TARGETS = {
   "linux-x64": {

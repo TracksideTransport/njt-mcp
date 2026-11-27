@@ -6,7 +6,7 @@ NJ Transit data terms apply to anything this server returns. Register at <https:
 
 ## Why Rust
 
-The server is a long-running agent tool, same shape as [`gtfs-mcp`](https://github.com/sohampatwardhan/gtfs-mcp) ([npm `gtfs-mcp` 0.3.0](https://www.npmjs.com/package/gtfs-mcp)):
+The server is a long-running agent tool, same shape as [`gtfs-mcp`](https://github.com/TracksideTransport/gtfs-mcp) ([npm `gtfs-mcp` 0.3.0](https://www.npmjs.com/package/gtfs-mcp)):
 
 - `rmcp` speaks stdio and streamable HTTP.
 - `prost` decodes the vendored GTFS-Realtime schema.
@@ -45,7 +45,7 @@ From crates.io, once the crate exists:
 cargo install njt-mcp --locked
 ```
 
-Prebuilt archives, checksums, and installers are attached to [GitHub Releases](https://github.com/sohampatwardhan/njt-mcp/releases):
+Prebuilt archives, checksums, and installers are attached to [GitHub Releases](https://github.com/TracksideTransport/njt-mcp/releases):
 
 | Archive | Platform |
 | --- | --- |
@@ -158,7 +158,7 @@ NJT_USERNAME=replace-me NJT_PASSWORD=replace-me npx -y njt-mcp http
 Rust 1.88 or newer. The GTFS-Realtime schema is vendored in `proto/gtfs-realtime.proto` (Apache-2.0) and compiled with a vendored `protoc`, so a system protobuf compiler is not required. `cargo test` does not call NJ Transit.
 
 ```bash
-git clone https://github.com/sohampatwardhan/njt-mcp
+git clone https://github.com/TracksideTransport/njt-mcp
 cd njt-mcp
 cargo build --release --locked
 ./target/release/njt-mcp --version

@@ -4,7 +4,7 @@
 # PREFIX defaults to $HOME/.local (the binary is placed in $PREFIX/bin).
 set -eu
 
-repo="sohampatwardhan/njt-mcp"
+repo="TracksideTransport/njt-mcp"
 version="${NJT_MCP_VERSION:-}"
 if [ -z "$version" ]; then
   base="https://github.com/${repo}/releases/latest/download"

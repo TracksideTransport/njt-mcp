@@ -5,9 +5,9 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sohampatwardhan/njt-mcp"
+    "url": "https://github.com/TracksideTransport/njt-mcp"
   },
-  "homepage": "https://github.com/sohampatwardhan/njt-mcp#readme",
+  "homepage": "https://github.com/TracksideTransport/njt-mcp#readme",
   "bin": {
     "njt-mcp": "bin/njt-mcp.js"
   },

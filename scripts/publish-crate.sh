@@ -17,7 +17,7 @@ if [[ -z "$version" ]]; then
   exit 1
 fi
 
-ua="njt-mcp (${version}; +https://github.com/sohampatwardhan/njt-mcp)"
+ua="njt-mcp (${version}; +https://github.com/TracksideTransport/njt-mcp)"
 
 version_on_index() {
   local code

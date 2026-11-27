@@ -4,7 +4,7 @@
 [![crates.io](https://img.shields.io/crates/v/njt-mcp)](https://crates.io/crates/njt-mcp)
 [![docs.rs](https://docs.rs/njt-mcp/badge.svg)](https://docs.rs/njt-mcp)
 
-MCP server for NJ Transit rail, bus, and light rail. The current release is 0.1.0. Source and the full guide: https://github.com/sohampatwardhan/njt-mcp
+MCP server for NJ Transit rail, bus, and light rail. The current release is 0.1.0. Source and the full guide: https://github.com/TracksideTransport/njt-mcp
 
 NJ Transit data terms apply. Register at https://developer.njtransit.com/registration and request access to each API. `replace-me` below is not a real credential.
 
@@ -133,7 +133,7 @@ NJT_USERNAME=replace-me NJT_PASSWORD=replace-me npx -y njt-mcp http
 cargo install njt-mcp --locked
 ```
 
-Release archives and installers are on the [GitHub Releases](https://github.com/sohampatwardhan/njt-mcp/releases) page. `NJT_MCP_BINARY=/path/to/njt-mcp` uses that binary instead of the downloaded one.
+Release archives and installers are on the [GitHub Releases](https://github.com/TracksideTransport/njt-mcp/releases) page. `NJT_MCP_BINARY=/path/to/njt-mcp` uses that binary instead of the downloaded one.
 
 The same launcher is published as `@sohampatwardhan/njt-mcp` on GitHub Packages. `npx -y njt-mcp` on npmjs.org is the usual install. To use the scoped package, add this to `.npmrc` (the token needs `read:packages`):
 

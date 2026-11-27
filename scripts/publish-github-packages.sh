@@ -44,7 +44,7 @@ if data.get("version") != version:
 data["name"] = "@sohampatwardhan/njt-mcp"
 data["repository"] = {
     "type": "git",
-    "url": "https://github.com/sohampatwardhan/njt-mcp",
+    "url": "https://github.com/TracksideTransport/njt-mcp",
 }
 data["publishConfig"] = {"registry": "https://npm.pkg.github.com"}
 data.pop("optionalDependencies", None)
